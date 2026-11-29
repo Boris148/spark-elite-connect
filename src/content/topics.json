@@ -698,11 +698,13 @@
       "publishedAt": "2026-07-13T14:01:55.886Z"
     },
     {
-      "status": "pending",
+      "status": "published",
       "category": "Paid Media",
       "keyword": "google ads call only campaigns for hvac",
       "intent": "commercial",
-      "angle": "Why call-only campaigns still beat search campaigns for HVAC emergencies under a $75 CPL, with bid and ad copy structure."
+      "angle": "Why call-only campaigns still beat search campaigns for HVAC emergencies under a $75 CPL, with bid and ad copy structure.",
+      "slug": "google-ads-call-only-campaigns-for-hvac-the-sub-75-cpl-play",
+      "publishedAt": "2026-11-29T15:01:24.959Z"
     },
     {
       "status": "published",
