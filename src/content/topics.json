@@ -716,11 +716,13 @@
       "publishedAt": "2026-07-14T14:01:31.331Z"
     },
     {
-      "status": "pending",
+      "status": "published",
       "category": "Paid Media",
       "keyword": "meta advantage plus shopping campaigns vs manual campaigns",
       "intent": "commercial",
-      "angle": "When Advantage+ actually wins for lead gen (spoiler: rarely under $150/day) and the manual ASC hybrid setup we run instead."
+      "angle": "When Advantage+ actually wins for lead gen (spoiler: rarely under $150/day) and the manual ASC hybrid setup we run instead.",
+      "slug": "meta-advantage-plus-shopping-campaigns-vs-manual-for-lead-gen",
+      "publishedAt": "2026-11-30T15:01:25.760Z"
     },
     {
       "status": "published",
