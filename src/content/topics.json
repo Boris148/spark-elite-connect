@@ -887,11 +887,13 @@
       "publishedAt": "2026-07-26T14:01:42.588Z"
     },
     {
-      "status": "pending",
+      "status": "published",
       "category": "Lead Generation",
       "keyword": "how to get more leads for a law firm without seo",
       "intent": "informational",
-      "angle": "Rank the 4 fastest paid channels (LSA, Google Ads, Meta lead ads, YouTube) by intake-to-signed-case ratio for PI, family, and criminal defense firms."
+      "angle": "Rank the 4 fastest paid channels (LSA, Google Ads, Meta lead ads, YouTube) by intake-to-signed-case ratio for PI, family, and criminal defense firms.",
+      "slug": "how-to-get-more-leads-for-a-law-firm-without-seo-4-paid-channels",
+      "publishedAt": "2026-12-07T15:01:28.544Z"
     },
     {
       "status": "published",
