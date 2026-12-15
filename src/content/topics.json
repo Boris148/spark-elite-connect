@@ -1058,11 +1058,13 @@
       "publishedAt": "2026-08-05T14:01:33.671Z"
     },
     {
-      "status": "pending",
+      "status": "published",
       "category": "Marketing Automation",
       "keyword": "gohighlevel calendar automation for med spas",
       "intent": "informational",
-      "angle": "The exact GHL calendar + tag + workflow build that eliminates no-shows for Botox consults using deposit holds and 3-touch reminders."
+      "angle": "The exact GHL calendar + tag + workflow build that eliminates no-shows for Botox consults using deposit holds and 3-touch reminders.",
+      "slug": "gohighlevel-calendar-automation-for-med-spas-that-kills-no-shows",
+      "publishedAt": "2026-12-15T15:01:26.869Z"
     },
     {
       "status": "published",
