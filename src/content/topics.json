@@ -1121,11 +1121,13 @@
       "publishedAt": "2026-08-09T14:01:24.884Z"
     },
     {
-      "status": "pending",
+      "status": "published",
       "category": "Funding & AOS",
       "keyword": "aos funding approval requirements and timeline",
       "intent": "transactional",
-      "angle": "Exact credit profile, documentation, and 21-day timeline for AOS approval — including the three disqualifiers most applicants miss."
+      "angle": "Exact credit profile, documentation, and 21-day timeline for AOS approval — including the three disqualifiers most applicants miss.",
+      "slug": "aos-funding-approval-requirements-and-the-real-21-day-timeline",
+      "publishedAt": "2026-12-18T15:01:40.322Z"
     },
     {
       "status": "published",
