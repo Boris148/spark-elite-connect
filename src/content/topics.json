@@ -1193,11 +1193,13 @@
       "publishedAt": "2026-08-13T14:01:35.492Z"
     },
     {
-      "status": "pending",
+      "status": "published",
       "category": "Lead Generation",
       "keyword": "lead generation for commercial solar installers",
       "intent": "commercial",
-      "angle": "Why residential solar tactics fail for commercial and the 3-channel outbound + LinkedIn + Google Ads stack that fills a $2M+ commercial solar pipeline."
+      "angle": "Why residential solar tactics fail for commercial and the 3-channel outbound + LinkedIn + Google Ads stack that fills a $2M+ commercial solar pipeline.",
+      "slug": "lead-generation-for-commercial-solar-installers-the-2m-stack",
+      "publishedAt": "2026-12-22T15:48:19.231Z"
     },
     {
       "status": "published",
