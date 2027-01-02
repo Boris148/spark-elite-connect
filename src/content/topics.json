@@ -1400,11 +1400,13 @@
       "publishedAt": "2026-08-25T14:01:35.432Z"
     },
     {
-      "status": "pending",
+      "status": "published",
       "category": "AI in Marketing",
       "keyword": "ai meeting notes tools for account managers at marketing agencies",
       "intent": "commercial",
-      "angle": "Head-to-head test of Fathom, Fireflies, and Otter on client-call accuracy, CRM push, and the one that actually reduces account manager hours by 6+ per week."
+      "angle": "Head-to-head test of Fathom, Fireflies, and Otter on client-call accuracy, CRM push, and the one that actually reduces account manager hours by 6+ per week.",
+      "slug": "ai-meeting-notes-tools-for-agency-account-managers-compared",
+      "publishedAt": "2027-01-02T15:27:58.961Z"
     },
     {
       "status": "published",
